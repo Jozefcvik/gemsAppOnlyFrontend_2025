@@ -1,0 +1,64 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Node modules
+node_modules/
+
+# Dependency directories
+jspm_packages/
+
+# Build outputs
+build/
+dist/
+.temp/
+.next/
+out/
+
+# Production files
+.env
+.env.*.local
+.env.local
+
+# Cache
+.cache/
+.next/
+.nyc_output/
+coverage/
+.vscode/
+.idea/
+.DS_Store
+
+# Testing
+coverage/
+jest-test-results.json
+
+# React-specific
+*.env
+*.env.local
+*.env.development.local
+*.env.test.local
+*.env.production.local
+*.log
+*.tgz
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Optional lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Serve build artifacts (if using serve)
+*.serve.json
